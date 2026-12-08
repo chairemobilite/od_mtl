@@ -41,7 +41,7 @@ householdTwoWheelNumber,RadioNumber,TRUE,home,,household.twoWheelNumber,"**Motoc
 __Aussi appelé cyclomoteur ou mobylette__","**Motorcycles or scooters** requiring a licence
 __Also known as mopeds or motorized scooters__",,,"min=0
 Max=4
-overMaxAllowed",join_with=${householdBicycleNumber},,,,twoWheelNumberHelpPopup,,,TRUE,,,,,
+overMaxAllowed",join_with=${householdBicycleNumber},,twoWheelNumberValidation,,twoWheelNumberHelpPopup,,,TRUE,,,,,
 householdBicycleNumber,RadioNumber,TRUE,home,,household.bicycleNumber,"**Vélo(s)** à la disposition de votre ménage 
 __Indiquer seulement les vélos des ados ou adultes dans un état utilisable, incluant les vélos à assistance électrique. Ne pas inclure les vélos pour enfants.__","**Bicycles** owned by household members
 __Include only bicycles belonging to teenagers or adults that are in usable condition, including electric-assist bicycles. Do not include children’s bicycles.__",,,"min=0

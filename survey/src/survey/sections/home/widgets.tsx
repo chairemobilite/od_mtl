@@ -171,7 +171,7 @@ export const householdTwoWheelNumber: WidgetConfig.InputRadioNumberType = {
     overMaxAllowed: true,
     helpPopup: customHelpPopup.twoWheelNumberHelpPopup,
     conditional: defaultConditional,
-    validations: validations.requiredValidation
+    validations: validations.twoWheelNumberValidation
 };
 
 export const householdBicycleNumber: WidgetConfig.InputRadioNumberType = {
