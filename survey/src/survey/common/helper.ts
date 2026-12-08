@@ -253,7 +253,10 @@ const travelBehaviorForPersonComplete = function ({
     // Should ask school place is both shouldAskNotSchoolTrip and the conditional is `false`
     const shouldAskSchoolPlace =
         shouldAskNoSchoolTrip &&
-        conditionals.hasSchoolLocationNotSetConditional(interview, `household.persons.${person._uuid}`)[0];
+        conditionals.hasSchoolLocationNotSetConditional(
+            interview,
+            `household.persons.${person._uuid}.hasSchoolPlace`
+        )[0];
     const shouldAskNoWorkTrip = shouldAskForNoWorkTripReason({ person, interview });
     if (!shouldAskNoSchoolTrip && !shouldAskNoWorkTrip) {
         return true;
