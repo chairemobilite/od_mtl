@@ -335,10 +335,10 @@ describe('test survey day assignation', function () {
 
     test.each([
         { name: 'monday', previousDay: '2026-09-14', vector: [1.0, 0.0, 0.0], daysBefore: 0 },
-        { name: 'tuesday', previousDay: '2026-09-15', vector: [0.23, 0.77, 0.0], daysBefore: 0 },
-        { name: 'wednesday', previousDay: '2026-09-16', vector: [0.08, 0.91, 0.01], daysBefore: 1 },
-        { name: 'thursday', previousDay: '2026-09-17', vector: [0.65, 0.35, 0.0], daysBefore: 0 },
-        { name: 'friday', previousDay: '2026-09-18', vector: [0.0, 0.0, 1.0], daysBefore: 2 },
+        { name: 'tuesday', previousDay: '2026-09-15', vector: [0.2, 0.8, 0.0], daysBefore: 0 },
+        { name: 'wednesday', previousDay: '2026-09-16', vector: [0.35, 0.65, 0.0], daysBefore: 1 },
+        { name: 'thursday', previousDay: '2026-09-17', vector: [0.0, 0.15, 0.85], daysBefore: 0 },
+        { name: 'friday', previousDay: '2026-09-18', vector: [0.0, 0.4, 0.6], daysBefore: 2 },
         { name: 'saturday', previousDay: '2026-09-19', vector: [0.0, 0.0, 1.0], daysBefore: 2 },
         { name: 'sunday', previousDay: '2026-09-20', vector: [0.0, 0.0, 1.0], daysBefore: 2 }
     ])('uses the fixed probability vector when previous day is $name', async ({ previousDay, vector, daysBefore }) => {

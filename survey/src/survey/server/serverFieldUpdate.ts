@@ -121,10 +121,10 @@ const DAYS_BEFORE_REVISING_DATE = 5;
 // of days before previous day
 const daysBeforeProbabilityVectors = [
     [1.0, 0.0, 0.0], // interviews started on tuesday (previous day monday, isoWeekday 1)
-    [0.23, 0.77, 0.0],
-    [0.08, 0.91, 0.01],
-    [0.65, 0.35, 0.0],
-    [0.0, 0.0, 1.0],
+    [0.2, 0.8, 0.0],
+    [0.35, 0.65, 0.0],
+    [0.0, 0.15, 0.85],
+    [0.0, 0.4, 0.6],
     [0.0, 0.0, 1.0],
     [0, 0, 1] // interviews started on monday (previous sunday, isoWeekday 7)
 ];
